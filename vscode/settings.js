@@ -1,40 +1,66 @@
 (() => {
     'use strict';
     globalThis.suggestLayoutCustomization?.dispose?.();
+
     const widgets = new Map();
     const rootStyle = document.documentElement.style;
-    const propertyNames = ['--custom-suggest-height', '--custom-suggest-details-left', '--custom-suggest-details-top'];
+    const propertyNames = [
+        '--custom-suggest-height',
+        '--custom-suggest-details-left',
+        '--custom-suggest-details-top'
+    ];
+
     let discovery;
     let stopped = false;
     const api = globalThis.suggestLayoutCustomization = { status: 'waiting', dispose };
 
     function setProperty(style, name, value) {
-        if (style.getPropertyValue(name) !== value) style.setProperty(name, value);
+        if (style.getPropertyValue(name) !== value)
+            style.setProperty(name, value);
     }
 
     function attach(widget) {
-        if (widgets.has(widget)) return;
+        if (widgets.has(widget))
+            return;
+
         let frame = 0;
         let disposed = false;
         let rows;
+
         function update() {
             frame = 0;
-            if (disposed || !widget.isConnected) return;
-            if (!rows?.isConnected) rows = widget.querySelector('.tree .monaco-list .monaco-list-rows');
+
+            if (disposed || !widget.isConnected)
+                return;
+
+            if (!rows?.isConnected)
+                rows = widget.querySelector('.tree .monaco-list .monaco-list-rows');
+
             const rect = widget.getBoundingClientRect();
-            if (!rect.width || !rect.height) return;
+
+            if (!rect.width || !rect.height)
+                return;
+
             const height = rows && (rows.childElementCount < 13 ? rows.style.height : widget.style.height);
-            if (height) setProperty(widget.style, '--custom-suggest-height', height);
+
+            if (height)
+                setProperty(widget.style, '--custom-suggest-height', height);
+
             setProperty(rootStyle, '--custom-suggest-details-left', `${rect.left}px`);
             setProperty(rootStyle, '--custom-suggest-details-top', `${rect.bottom + 1}px`);
         }
+
         function schedule() {
-            if (!disposed && !frame) frame = requestAnimationFrame(update);
+            if (!disposed && !frame)
+                frame = requestAnimationFrame(update);
         }
+
         const mutations = new MutationObserver(schedule);
         mutations.observe(widget, { subtree: true, childList: true, attributes: true, attributeFilter: ['style', 'class'] });
+
         const resize = new ResizeObserver(schedule);
         resize.observe(widget);
+
         widgets.set(widget, {
             schedule,
             dispose() {
@@ -45,31 +71,46 @@
                 widget.style.removeProperty('--custom-suggest-height');
             },
         });
+
         schedule();
     }
 
     function discover(node) {
-        if (node.nodeType !== 1) return;
+        if (node.nodeType !== 1)
+            return;
 
-        if (node.matches('.suggest-widget')) attach(node);
+        if (node.matches('.suggest-widget')) {
+            attach(node);
+        }
         else if (!node.closest('.suggest-widget')) {
-            for (const widget of node.querySelectorAll('.suggest-widget')) attach(widget);
+            for (const widget of node.querySelectorAll('.suggest-widget')) {
+                attach(widget);
+            }
         }
     }
 
     function scheduleAll() {
-        for (const controller of widgets.values()) controller.schedule();
+        for (const controller of widgets.values())
+            controller.schedule();
     }
 
     function start() {
-        if (stopped) return;
+        if (stopped)
+            return;
+
         discover(document.documentElement);
+
         discovery = new MutationObserver(records => {
             let removed = false;
+
             for (const record of records) {
-                for (const node of record.addedNodes) discover(node);
+                for (const node of record.addedNodes) {
+                    discover(node);
+                }
+
                 removed ||= record.removedNodes.length > 0;
             }
+
             if (removed) {
                 for (const [widget, controller] of widgets) {
                     if (!widget.isConnected) {
@@ -79,6 +120,7 @@
                 }
             }
         });
+
         discovery.observe(document.body, { childList: true, subtree: true });
         window.addEventListener('resize', scheduleAll);
         document.addEventListener('scroll', scheduleAll, true);
@@ -86,20 +128,30 @@
     }
 
     function dispose() {
-        if (stopped) return;
+        if (stopped)
+            return;
+
         stopped = true;
         document.removeEventListener('DOMContentLoaded', start);
         discovery?.disconnect();
         window.removeEventListener('resize', scheduleAll);
         document.removeEventListener('scroll', scheduleAll, true);
-        for (const controller of widgets.values()) controller.dispose();
+
+        for (const controller of widgets.values())
+            controller.dispose();
+
         widgets.clear();
-        for (const name of propertyNames) rootStyle.removeProperty(name);
+
+        for (const name of propertyNames)
+            rootStyle.removeProperty(name);
+
         api.status = 'disposed';
     }
 
-    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, { once: true });
-    else start();
+    if (document.readyState === 'loading')
+        document.addEventListener('DOMContentLoaded', start, { once: true });
+    else
+        start();
 })();
 
 (() => {

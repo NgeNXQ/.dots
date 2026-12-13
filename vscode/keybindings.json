@@ -338,12 +338,12 @@
     {
         "key": "escape",
         "command": "-agentsVoice.cancelActiveRequest",
-        "when": "agentsVoiceConnected && agentsVoiceEntitled && chatIsEnabled && chatSessionHasActiveRequest && config.agents.voice.enabled && inChatInput && !editorHasMultipleSelections && !editorHasSelection && !editorHoverVisible"
+        "when": "agentsVoiceConnected && agentsVoiceEntitled && chatIsEnabled && chatSessionHasActiveRequest && config.agents.voice.enabled && inChatInput && !editorHasMultipleSelections && !editorHasSelection && !editorHoverVisible || agentsVoiceConnected && chatIsEnabled && chatSessionHasActiveRequest && config.agents.voice.enabled && inChatInput && !editorHasMultipleSelections && !editorHasSelection && !editorHoverVisible && config.agents.voice.useBYOKVoiceModel =~ /\\S/"
     },
     {
         "key": "escape",
         "command": "-agentsVoice.disconnect",
-        "when": "agentsVoiceConnected && agentsVoiceEntitled && agentsVoiceInitiatedHere && chatIsEnabled && config.agents.voice.enabled && inChatInput && !chatSessionHasActiveRequest && !editorHasMultipleSelections && !editorHasSelection && !editorHoverVisible || agentsVoiceConnected && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !chatSessionHasActiveRequest && !editorHasMultipleSelections && !editorHasSelection && !editorHoverVisible && !isSessionsWindow"
+        "when": "agentsVoiceConnected && agentsVoiceEntitled && agentsVoiceInitiatedHere && chatIsEnabled && config.agents.voice.enabled && inChatInput && !chatSessionHasActiveRequest && !editorHasMultipleSelections && !editorHasSelection && !editorHoverVisible || agentsVoiceConnected && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !chatSessionHasActiveRequest && !editorHasMultipleSelections && !editorHasSelection && !editorHoverVisible && !isSessionsWindow || agentsVoiceConnected && agentsVoiceInitiatedHere && chatIsEnabled && config.agents.voice.enabled && inChatInput && !chatSessionHasActiveRequest && !editorHasMultipleSelections && !editorHasSelection && !editorHoverVisible && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceConnected && chatIsEnabled && config.agents.voice.enabled && inChatInput && !chatSessionHasActiveRequest && !editorHasMultipleSelections && !editorHasSelection && !editorHoverVisible && !isSessionsWindow && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceConnecting && agentsVoiceEntitled && agentsVoiceInitiatedHere && chatIsEnabled && config.agents.voice.enabled && inChatInput && !chatSessionHasActiveRequest && !editorHasMultipleSelections && !editorHasSelection && !editorHoverVisible || agentsVoiceConnecting && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !chatSessionHasActiveRequest && !editorHasMultipleSelections && !editorHasSelection && !editorHoverVisible && !isSessionsWindow || agentsVoiceConnecting && agentsVoiceInitiatedHere && chatIsEnabled && config.agents.voice.enabled && inChatInput && !chatSessionHasActiveRequest && !editorHasMultipleSelections && !editorHasSelection && !editorHoverVisible && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceConnecting && chatIsEnabled && config.agents.voice.enabled && inChatInput && !chatSessionHasActiveRequest && !editorHasMultipleSelections && !editorHasSelection && !editorHoverVisible && !isSessionsWindow && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceConnected && agentsVoiceConnecting && agentsVoiceEntitled && agentsVoiceInitiatedHere && chatIsEnabled && config.agents.voice.enabled && inChatInput && !chatSessionHasActiveRequest && !editorHasMultipleSelections && !editorHasSelection && !editorHoverVisible || agentsVoiceConnected && agentsVoiceConnecting && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !chatSessionHasActiveRequest && !editorHasMultipleSelections && !editorHasSelection && !editorHoverVisible && !isSessionsWindow || agentsVoiceConnected && agentsVoiceConnecting && agentsVoiceInitiatedHere && chatIsEnabled && config.agents.voice.enabled && inChatInput && !chatSessionHasActiveRequest && !editorHasMultipleSelections && !editorHasSelection && !editorHoverVisible && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceConnected && agentsVoiceConnecting && chatIsEnabled && config.agents.voice.enabled && inChatInput && !chatSessionHasActiveRequest && !editorHasMultipleSelections && !editorHasSelection && !editorHoverVisible && !isSessionsWindow && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceConnected && agentsVoiceEntitled && agentsVoiceInitiatedHere && chatIsEnabled && config.agents.voice.enabled && inChatInput && !chatSessionHasActiveRequest && !editorHasMultipleSelections && !editorHasSelection && !editorHoverVisible && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceConnected && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !chatSessionHasActiveRequest && !editorHasMultipleSelections && !editorHasSelection && !editorHoverVisible && !isSessionsWindow && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceConnecting && agentsVoiceEntitled && agentsVoiceInitiatedHere && chatIsEnabled && config.agents.voice.enabled && inChatInput && !chatSessionHasActiveRequest && !editorHasMultipleSelections && !editorHasSelection && !editorHoverVisible && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceConnecting && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !chatSessionHasActiveRequest && !editorHasMultipleSelections && !editorHasSelection && !editorHoverVisible && !isSessionsWindow && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceConnected && agentsVoiceConnecting && agentsVoiceEntitled && agentsVoiceInitiatedHere && chatIsEnabled && config.agents.voice.enabled && inChatInput && !chatSessionHasActiveRequest && !editorHasMultipleSelections && !editorHasSelection && !editorHoverVisible && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceConnected && agentsVoiceConnecting && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !chatSessionHasActiveRequest && !editorHasMultipleSelections && !editorHasSelection && !editorHoverVisible && !isSessionsWindow && config.agents.voice.useBYOKVoiceModel =~ /\\S/"
     },
     {
         "key": "escape",
@@ -1383,7 +1383,7 @@
     {
         "key": "ctrl+/",
         "command": "-workbench.action.chat.attachContext",
-        "when": "inChatInput && chatLocation == 'panel'"
+        "when": "inChatInput && !chatTranscriptProgressActive && chatLocation == 'panel'"
     },
     {
         "key": "ctrl+.",
@@ -1398,17 +1398,17 @@
     {
         "key": "enter",
         "command": "-workbench.action.chat.submit",
-        "when": "chatInputHasSendableContent && chatSessionOptionsValid && inChatInput && !chatSessionRequestInProgress && !withinEditSessionDiff || chatInputHasSendableContent && chatSessionOptionsValid && inChatInput && !withinEditSessionDiff && chatEditingSentRequest == 's'"
+        "when": "chatInputHasSendableContent && chatSessionOptionsValid && inChatInput && !chatInputBlocked && !chatSessionRequestInProgress && !chatTranscriptProgressActive && !withinEditSessionDiff || chatInputHasSendableContent && chatSessionOptionsValid && inChatInput && !chatInputBlocked && !chatTranscriptProgressActive && !withinEditSessionDiff && chatEditingSentRequest == 's'"
     },
     {
         "key": "ctrl+enter",
         "command": "-workbench.action.chat.submitWithCodebase",
-        "when": "chatInputHasText && inChatInput && !chatSessionRequestInProgress"
+        "when": "chatInputHasText && inChatInput && !chatSessionRequestInProgress && !chatTranscriptProgressActive"
     },
     {
         "key": "shift+alt+enter",
         "command": "-workbench.action.chat.submitWithoutDispatching",
-        "when": "chatInputHasText && inChatInput && !chatSessionRequestInProgress && chatAgentKind == 'ask'"
+        "when": "chatInputHasText && inChatInput && !chatSessionRequestInProgress && !chatTranscriptProgressActive && chatAgentKind == 'ask'"
     },
     {
         "key": "alt+f5",
@@ -1453,22 +1453,22 @@
     {
         "key": "alt+enter",
         "command": "-workbench.action.chat.queueMessage",
-        "when": "chatInputHasText && inChatInput && chatEditingSentRequest == 'st' || chatInputHasText && inChatInput && config.chat.requestQueuing.defaultAction == 'steer' && chatEditingSentRequest != 'q' && chatEditingSentRequest != 'st'"
+        "when": "chatInputHasText && inChatInput && !chatInputBlocked && !chatTranscriptProgressActive && chatEditingSentRequest == 'st' || chatInputHasText && inChatInput && !chatInputBlocked && !chatTranscriptProgressActive && config.chat.requestQueuing.defaultAction == 'steer' && chatEditingSentRequest != 'q' && chatEditingSentRequest != 'st'"
     },
     {
         "key": "enter",
         "command": "-workbench.action.chat.queueMessage",
-        "when": "chatInputHasText && inChatInput && chatEditingSentRequest == 'q' && chatEditingSentRequest != 's' || chatInputHasText && chatSessionRequestInProgress && inChatInput && chatEditingSentRequest == 'q' && chatEditingSentRequest != 's' || chatInputHasText && inChatInput && chatEditingSentRequest == 'q' && chatEditingSentRequest == 'st' && chatEditingSentRequest != 's' || chatInputHasText && chatSessionRequestInProgress && inChatInput && chatEditingSentRequest != 'q' && chatEditingSentRequest != 's' && chatEditingSentRequest != 'st' && config.chat.requestQueuing.defaultAction != 'steer'"
+        "when": "chatInputHasText && inChatInput && !chatInputBlocked && !chatTranscriptProgressActive && chatEditingSentRequest == 'q' && chatEditingSentRequest != 's' || chatInputHasText && inChatInput && !chatInputBlocked && !chatTranscriptProgressActive && chatEditingSentRequest == 'q' && chatEditingSentRequest == 'st' && chatEditingSentRequest != 's' || chatInputHasText && chatSessionRequestInProgress && inChatInput && !chatInputBlocked && !chatTranscriptProgressActive && chatEditingSentRequest == 'q' && chatEditingSentRequest != 's' || chatInputHasText && chatSessionRequestInProgress && inChatInput && !chatInputBlocked && !chatTranscriptProgressActive && chatEditingSentRequest != 'q' && chatEditingSentRequest != 's' && chatEditingSentRequest != 'st' && config.chat.requestQueuing.defaultAction != 'steer'"
     },
     {
         "key": "enter",
         "command": "-workbench.action.chat.steerWithMessage",
-        "when": "chatInputHasText && inChatInput && chatEditingSentRequest == 'st' && chatEditingSentRequest != 's' || chatInputHasText && chatSessionRequestInProgress && inChatInput && chatEditingSentRequest == 'st' && chatEditingSentRequest != 's' || chatInputHasText && inChatInput && chatEditingSentRequest == 'q' && chatEditingSentRequest == 'st' && chatEditingSentRequest != 's' || chatInputHasText && chatSessionRequestInProgress && inChatInput && config.chat.requestQueuing.defaultAction == 'steer' && chatEditingSentRequest != 'q' && chatEditingSentRequest != 's' && chatEditingSentRequest != 'st'"
+        "when": "chatInputHasText && inChatInput && !chatInputBlocked && !chatTranscriptProgressActive && chatEditingSentRequest == 'st' && chatEditingSentRequest != 's' || chatInputHasText && inChatInput && !chatInputBlocked && !chatTranscriptProgressActive && chatEditingSentRequest == 'q' && chatEditingSentRequest == 'st' && chatEditingSentRequest != 's' || chatInputHasText && chatSessionRequestInProgress && inChatInput && !chatInputBlocked && !chatTranscriptProgressActive && chatEditingSentRequest == 'st' && chatEditingSentRequest != 's' || chatInputHasText && chatSessionRequestInProgress && inChatInput && !chatInputBlocked && !chatTranscriptProgressActive && config.chat.requestQueuing.defaultAction == 'steer' && chatEditingSentRequest != 'q' && chatEditingSentRequest != 's' && chatEditingSentRequest != 'st'"
     },
     {
         "key": "alt+enter",
         "command": "-workbench.action.chat.steerWithMessage",
-        "when": "chatInputHasText && inChatInput && chatEditingSentRequest == 'q' || chatInputHasText && inChatInput && chatEditingSentRequest != 'q' && chatEditingSentRequest != 'st' && config.chat.requestQueuing.defaultAction != 'steer'"
+        "when": "chatInputHasText && inChatInput && !chatInputBlocked && !chatTranscriptProgressActive && chatEditingSentRequest == 'q' || chatInputHasText && inChatInput && !chatInputBlocked && !chatTranscriptProgressActive && chatEditingSentRequest != 'q' && chatEditingSentRequest != 'st' && config.chat.requestQueuing.defaultAction != 'steer'"
     },
     {
         "key": "ctrl+shift+up",
@@ -1798,12 +1798,12 @@
     {
         "key": "ctrl+shift+space",
         "command": "-agentsVoice.pushToTalk",
-        "when": "agentsVoiceEntitled && agentsVoiceWidgetFocused && chatIsEnabled && config.agents.voice.enabled && !inputFocus"
+        "when": "agentsVoiceEntitled && agentsVoiceWidgetFocused && chatIsEnabled && config.agents.voice.enabled && !inputFocus || agentsVoiceWidgetFocused && chatIsEnabled && config.agents.voice.enabled && !inputFocus && config.agents.voice.useBYOKVoiceModel =~ /\\S/"
     },
     {
         "key": "ctrl+shift+space",
         "command": "-agentsVoice.startVoiceInChat",
-        "when": "agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !config.agents.voice.showButton || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !chatSpeechToTextConfigured || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !config.agents.voice.showButton || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !config.dictation.showButton || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !chatSpeechToTextConfigured && !config.agents.voice.showButton || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !config.agents.voice.showButton && !config.dictation.showButton"
+        "when": "false && false && inChatInput || false && inChatInput && chatIsEnabled && config.agents.voice.enabled && !agentsVoiceEntitled && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || false && inChatInput && chatIsEnabled && config.agents.voice.enabled && !agentsVoiceEntitled && !chatSpeechToTextConfigured && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || inChatInput && !agentsVoiceConnected && chatIsEnabled && config.agents.voice.enabled && !agentsVoiceEntitled && !chatSpeechToTextConfigured && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || inChatInput && !agentsVoiceConnected && chatIsEnabled && config.agents.voice.enabled && !agentsVoiceEntitled && !config.agents.voice.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || inChatInput && !agentsVoiceConnected && chatIsEnabled && config.agents.voice.enabled && !agentsVoiceEntitled && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || inChatInput && !agentsVoiceConnected && chatIsEnabled && config.agents.voice.enabled && !agentsVoiceEntitled && !chatSpeechToTextConfigured && !config.agents.voice.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || inChatInput && !agentsVoiceConnected && chatIsEnabled && config.agents.voice.enabled && !agentsVoiceEntitled && !chatSpeechToTextConfigured && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || inChatInput && !agentsVoiceConnected && chatIsEnabled && config.agents.voice.enabled && !agentsVoiceEntitled && !config.agents.voice.showButton && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || inChatInput && !agentsVoiceEntitled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !chatIsEnabled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !config.agents.voice.enabled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !config.agents.voice.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || false && false && inChatInput && !agentsVoiceConnected || false && false && inChatInput && !agentsVoiceEntitled || false && inChatInput && !agentsVoiceConnected && chatIsEnabled && config.agents.voice.enabled && !agentsVoiceEntitled && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || false && inChatInput && !agentsVoiceConnected && chatIsEnabled && config.agents.voice.enabled && !agentsVoiceEntitled && !chatSpeechToTextConfigured && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || chatIsEnabled && config.agents.voice.enabled && inChatInput && chatIsEnabled && config.agents.voice.enabled && !agentsVoiceEntitled && !config.agents.voice.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || chatIsEnabled && config.agents.voice.enabled && inChatInput && chatIsEnabled && config.agents.voice.enabled && !agentsVoiceEntitled && !chatSpeechToTextConfigured && !config.agents.voice.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || chatIsEnabled && config.agents.voice.enabled && inChatInput && chatIsEnabled && config.agents.voice.enabled && !agentsVoiceEntitled && !config.agents.voice.showButton && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || chatIsEnabled && config.agents.voice.enabled && inChatInput && chatIsEnabled && config.agents.voice.enabled && !agentsVoiceEntitled && !chatSpeechToTextConfigured && !config.agents.voice.showButton && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || inChatInput && !agentsVoiceConnected && !agentsVoiceEntitled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !chatIsEnabled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !chatSpeechToTextConfigured && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !config.agents.voice.enabled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !config.agents.voice.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceEntitled && !chatIsEnabled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceEntitled && !chatSpeechToTextConfigured && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceEntitled && !config.agents.voice.enabled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceEntitled && !config.agents.voice.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceEntitled && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !chatIsEnabled && !chatSpeechToTextConfigured && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !chatIsEnabled && !config.agents.voice.enabled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !chatIsEnabled && !config.agents.voice.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !chatIsEnabled && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !chatSpeechToTextConfigured && !config.agents.voice.enabled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !chatSpeechToTextConfigured && !config.agents.voice.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !config.agents.voice.enabled && !config.agents.voice.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !config.agents.voice.enabled && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !config.agents.voice.showButton && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || false && false && inChatInput && !agentsVoiceConnected && !agentsVoiceEntitled || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !config.agents.voice.showButton || chatIsEnabled && config.agents.voice.enabled && inChatInput && !config.agents.voice.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || inChatInput && !agentsVoiceConnected && !agentsVoiceEntitled && !chatIsEnabled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !agentsVoiceEntitled && !chatSpeechToTextConfigured && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !agentsVoiceEntitled && !config.agents.voice.enabled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !agentsVoiceEntitled && !config.agents.voice.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !agentsVoiceEntitled && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !chatIsEnabled && !chatSpeechToTextConfigured && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !chatIsEnabled && !config.agents.voice.enabled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !chatIsEnabled && !config.agents.voice.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !chatIsEnabled && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !chatSpeechToTextConfigured && !config.agents.voice.enabled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !chatSpeechToTextConfigured && !config.agents.voice.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !chatSpeechToTextConfigured && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !config.agents.voice.enabled && !config.agents.voice.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !config.agents.voice.enabled && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !config.agents.voice.showButton && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceEntitled && !chatIsEnabled && !chatSpeechToTextConfigured && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceEntitled && !chatIsEnabled && !config.agents.voice.enabled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceEntitled && !chatIsEnabled && !config.agents.voice.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceEntitled && !chatIsEnabled && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceEntitled && !chatSpeechToTextConfigured && !config.agents.voice.enabled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceEntitled && !chatSpeechToTextConfigured && !config.agents.voice.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceEntitled && !chatSpeechToTextConfigured && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceEntitled && !config.agents.voice.enabled && !config.agents.voice.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceEntitled && !config.agents.voice.enabled && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceEntitled && !config.agents.voice.showButton && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !chatIsEnabled && !chatSpeechToTextConfigured && !config.agents.voice.enabled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !chatIsEnabled && !chatSpeechToTextConfigured && !config.agents.voice.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !chatIsEnabled && !chatSpeechToTextConfigured && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !chatIsEnabled && !config.agents.voice.enabled && !config.agents.voice.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !chatIsEnabled && !config.agents.voice.enabled && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !chatIsEnabled && !config.agents.voice.showButton && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !chatSpeechToTextConfigured && !config.agents.voice.enabled && !config.agents.voice.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !chatSpeechToTextConfigured && !config.agents.voice.enabled && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !chatSpeechToTextConfigured && !config.agents.voice.showButton && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !config.agents.voice.enabled && !config.agents.voice.showButton && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !chatSpeechToTextConfigured || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !config.agents.voice.showButton || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !config.dictation.showButton || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !chatSpeechToTextConfigured && !config.agents.voice.showButton || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !config.agents.voice.showButton && !config.dictation.showButton || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !config.agents.voice.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !chatSpeechToTextConfigured && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !config.agents.voice.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || chatIsEnabled && config.agents.voice.enabled && inChatInput && !chatSpeechToTextConfigured && !config.agents.voice.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || chatIsEnabled && config.agents.voice.enabled && inChatInput && !config.agents.voice.showButton && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !chatSpeechToTextConfigured && !config.agents.voice.showButton || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !chatSpeechToTextConfigured && !config.dictation.showButton || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !chatSpeechToTextConfigured && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !config.agents.voice.showButton && !config.dictation.showButton || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !config.agents.voice.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !chatSpeechToTextConfigured && !config.agents.voice.showButton && !config.dictation.showButton || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !chatSpeechToTextConfigured && !config.agents.voice.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !config.agents.voice.showButton && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !chatSpeechToTextConfigured && !config.agents.voice.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !chatSpeechToTextConfigured && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !config.agents.voice.showButton && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || chatIsEnabled && config.agents.voice.enabled && inChatInput && !chatSpeechToTextConfigured && !config.agents.voice.showButton && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !chatSpeechToTextConfigured && !config.agents.voice.showButton && !config.dictation.showButton || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !chatSpeechToTextConfigured && !config.agents.voice.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !chatSpeechToTextConfigured && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !config.agents.voice.showButton && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !chatSpeechToTextConfigured && !config.agents.voice.showButton && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !chatSpeechToTextConfigured && !config.agents.voice.showButton && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !chatSpeechToTextConfigured && !config.agents.voice.showButton && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/"
     },
     {
         "key": "ctrl+shift+;",
@@ -2062,7 +2062,7 @@
     {
         "key": "ctrl+k ctrl+k",
         "command": "-editor.action.defineKeybinding",
-        "when": "resource == 'vscode-userdata:/c%3A/Users/NgenX/AppData/Roaming/Code/User/keybindings.json'"
+        "when": "resource == 'vscode-userdata:/c%3A/Users/NgenX/AppData/Roaming/VSCodium/User/keybindings.json'"
     },
     {
         "key": "tab",
@@ -2186,12 +2186,12 @@
     {
         "key": "ctrl+i",
         "command": "-inlineChat.askInChat",
-        "when": "config.inlineChat.askInChat && editorFocus && inlineChatFileBelongsToChat && inlineChatHasEditsAgent && inlineChatPossible && !editorReadonly && !editorSimpleInput || config.inlineChat.askInChat && editorFocus && inlineChatFileBelongsToChat && inlineChatHasNotebookAgent && inlineChatPossible && !editorReadonly && !editorSimpleInput && activeEditor == 'workbench.editor.notebook' || config.inlineChat.askInChat && editorFocus && inlineChatFileBelongsToChat && inlineChatHasNotebookInline && inlineChatPossible && !editorReadonly && !editorSimpleInput && activeEditor == 'workbench.editor.notebook'"
+        "when": "config.inlineChat.askInChat && editorFocus && inlineChatFileBelongsToChat && inlineChatHasEditsAgent && inlineChatPossible && !config.chat.disableAIFeatures && !editorReadonly && !editorSimpleInput || config.inlineChat.askInChat && editorFocus && inlineChatFileBelongsToChat && inlineChatHasNotebookAgent && inlineChatPossible && !config.chat.disableAIFeatures && !editorReadonly && !editorSimpleInput && activeEditor == 'workbench.editor.notebook' || config.inlineChat.askInChat && editorFocus && inlineChatFileBelongsToChat && inlineChatHasNotebookInline && inlineChatPossible && !config.chat.disableAIFeatures && !editorReadonly && !editorSimpleInput && activeEditor == 'workbench.editor.notebook'"
     },
     {
         "key": "ctrl+i",
         "command": "-inlineChat.start",
-        "when": "editorFocus && inlineChatHasEditsAgent && inlineChatPossible && !config.inlineChat.askInChat && !editorReadonly && !editorSimpleInput || editorFocus && inlineChatHasEditsAgent && inlineChatPossible && !editorReadonly && !editorSimpleInput && !inlineChatFileBelongsToChat || editorFocus && inlineChatHasEditsAgent && inlineChatPossible && !config.inlineChat.askInChat && !editorReadonly && !editorSimpleInput && !inlineChatFileBelongsToChat || editorFocus && inlineChatHasNotebookAgent && inlineChatPossible && !config.inlineChat.askInChat && !editorReadonly && !editorSimpleInput && activeEditor == 'workbench.editor.notebook' || editorFocus && inlineChatHasNotebookAgent && inlineChatPossible && !editorReadonly && !editorSimpleInput && !inlineChatFileBelongsToChat && activeEditor == 'workbench.editor.notebook' || editorFocus && inlineChatHasNotebookInline && inlineChatPossible && !config.inlineChat.askInChat && !editorReadonly && !editorSimpleInput && activeEditor == 'workbench.editor.notebook' || editorFocus && inlineChatHasNotebookInline && inlineChatPossible && !editorReadonly && !editorSimpleInput && !inlineChatFileBelongsToChat && activeEditor == 'workbench.editor.notebook' || editorFocus && inlineChatHasEditsAgent && inlineChatHasNotebookAgent && inlineChatPossible && !config.inlineChat.askInChat && !editorReadonly && !editorSimpleInput && activeEditor == 'workbench.editor.notebook' || editorFocus && inlineChatHasEditsAgent && inlineChatHasNotebookAgent && inlineChatPossible && !editorReadonly && !editorSimpleInput && !inlineChatFileBelongsToChat && activeEditor == 'workbench.editor.notebook' || editorFocus && inlineChatHasEditsAgent && inlineChatHasNotebookInline && inlineChatPossible && !config.inlineChat.askInChat && !editorReadonly && !editorSimpleInput && activeEditor == 'workbench.editor.notebook' || editorFocus && inlineChatHasEditsAgent && inlineChatHasNotebookInline && inlineChatPossible && !editorReadonly && !editorSimpleInput && !inlineChatFileBelongsToChat && activeEditor == 'workbench.editor.notebook' || editorFocus && inlineChatHasNotebookAgent && inlineChatHasNotebookInline && inlineChatPossible && !config.inlineChat.askInChat && !editorReadonly && !editorSimpleInput && activeEditor == 'workbench.editor.notebook' || editorFocus && inlineChatHasNotebookAgent && inlineChatHasNotebookInline && inlineChatPossible && !editorReadonly && !editorSimpleInput && !inlineChatFileBelongsToChat && activeEditor == 'workbench.editor.notebook' || editorFocus && inlineChatHasNotebookAgent && inlineChatPossible && !config.inlineChat.askInChat && !editorReadonly && !editorSimpleInput && !inlineChatFileBelongsToChat && activeEditor == 'workbench.editor.notebook' || editorFocus && inlineChatHasNotebookInline && inlineChatPossible && !config.inlineChat.askInChat && !editorReadonly && !editorSimpleInput && !inlineChatFileBelongsToChat && activeEditor == 'workbench.editor.notebook' || editorFocus && inlineChatHasEditsAgent && inlineChatHasNotebookAgent && inlineChatPossible && !config.inlineChat.askInChat && !editorReadonly && !editorSimpleInput && !inlineChatFileBelongsToChat && activeEditor == 'workbench.editor.notebook' || editorFocus && inlineChatHasEditsAgent && inlineChatHasNotebookInline && inlineChatPossible && !config.inlineChat.askInChat && !editorReadonly && !editorSimpleInput && !inlineChatFileBelongsToChat && activeEditor == 'workbench.editor.notebook' || editorFocus && inlineChatHasNotebookAgent && inlineChatHasNotebookInline && inlineChatPossible && !config.inlineChat.askInChat && !editorReadonly && !editorSimpleInput && !inlineChatFileBelongsToChat && activeEditor == 'workbench.editor.notebook'"
+        "when": "editorFocus && inlineChatHasEditsAgent && inlineChatPossible && !config.chat.disableAIFeatures && !config.inlineChat.askInChat && !editorReadonly && !editorSimpleInput || editorFocus && inlineChatHasEditsAgent && inlineChatPossible && !config.chat.disableAIFeatures && !editorReadonly && !editorSimpleInput && !inlineChatFileBelongsToChat || editorFocus && inlineChatHasEditsAgent && inlineChatPossible && !config.chat.disableAIFeatures && !config.inlineChat.askInChat && !editorReadonly && !editorSimpleInput && !inlineChatFileBelongsToChat || editorFocus && inlineChatHasNotebookAgent && inlineChatPossible && !config.chat.disableAIFeatures && !config.inlineChat.askInChat && !editorReadonly && !editorSimpleInput && activeEditor == 'workbench.editor.notebook' || editorFocus && inlineChatHasNotebookAgent && inlineChatPossible && !config.chat.disableAIFeatures && !editorReadonly && !editorSimpleInput && !inlineChatFileBelongsToChat && activeEditor == 'workbench.editor.notebook' || editorFocus && inlineChatHasNotebookInline && inlineChatPossible && !config.chat.disableAIFeatures && !config.inlineChat.askInChat && !editorReadonly && !editorSimpleInput && activeEditor == 'workbench.editor.notebook' || editorFocus && inlineChatHasNotebookInline && inlineChatPossible && !config.chat.disableAIFeatures && !editorReadonly && !editorSimpleInput && !inlineChatFileBelongsToChat && activeEditor == 'workbench.editor.notebook' || editorFocus && inlineChatHasEditsAgent && inlineChatHasNotebookAgent && inlineChatPossible && !config.chat.disableAIFeatures && !config.inlineChat.askInChat && !editorReadonly && !editorSimpleInput && activeEditor == 'workbench.editor.notebook' || editorFocus && inlineChatHasEditsAgent && inlineChatHasNotebookAgent && inlineChatPossible && !config.chat.disableAIFeatures && !editorReadonly && !editorSimpleInput && !inlineChatFileBelongsToChat && activeEditor == 'workbench.editor.notebook' || editorFocus && inlineChatHasEditsAgent && inlineChatHasNotebookInline && inlineChatPossible && !config.chat.disableAIFeatures && !config.inlineChat.askInChat && !editorReadonly && !editorSimpleInput && activeEditor == 'workbench.editor.notebook' || editorFocus && inlineChatHasEditsAgent && inlineChatHasNotebookInline && inlineChatPossible && !config.chat.disableAIFeatures && !editorReadonly && !editorSimpleInput && !inlineChatFileBelongsToChat && activeEditor == 'workbench.editor.notebook' || editorFocus && inlineChatHasNotebookAgent && inlineChatHasNotebookInline && inlineChatPossible && !config.chat.disableAIFeatures && !config.inlineChat.askInChat && !editorReadonly && !editorSimpleInput && activeEditor == 'workbench.editor.notebook' || editorFocus && inlineChatHasNotebookAgent && inlineChatHasNotebookInline && inlineChatPossible && !config.chat.disableAIFeatures && !editorReadonly && !editorSimpleInput && !inlineChatFileBelongsToChat && activeEditor == 'workbench.editor.notebook' || editorFocus && inlineChatHasNotebookAgent && inlineChatPossible && !config.chat.disableAIFeatures && !config.inlineChat.askInChat && !editorReadonly && !editorSimpleInput && !inlineChatFileBelongsToChat && activeEditor == 'workbench.editor.notebook' || editorFocus && inlineChatHasNotebookInline && inlineChatPossible && !config.chat.disableAIFeatures && !config.inlineChat.askInChat && !editorReadonly && !editorSimpleInput && !inlineChatFileBelongsToChat && activeEditor == 'workbench.editor.notebook' || editorFocus && inlineChatHasEditsAgent && inlineChatHasNotebookAgent && inlineChatPossible && !config.chat.disableAIFeatures && !config.inlineChat.askInChat && !editorReadonly && !editorSimpleInput && !inlineChatFileBelongsToChat && activeEditor == 'workbench.editor.notebook' || editorFocus && inlineChatHasEditsAgent && inlineChatHasNotebookInline && inlineChatPossible && !config.chat.disableAIFeatures && !config.inlineChat.askInChat && !editorReadonly && !editorSimpleInput && !inlineChatFileBelongsToChat && activeEditor == 'workbench.editor.notebook' || editorFocus && inlineChatHasNotebookAgent && inlineChatHasNotebookInline && inlineChatPossible && !config.chat.disableAIFeatures && !config.inlineChat.askInChat && !editorReadonly && !editorSimpleInput && !inlineChatFileBelongsToChat && activeEditor == 'workbench.editor.notebook'"
     },
     {
         "key": "enter",
@@ -3296,7 +3296,7 @@
     {
         "key": "alt+backspace",
         "command": "-workbench.action.chat.cancel",
-        "when": "chatSessionHasActiveRequest && !chatRemoteJobCreating"
+        "when": "chatSessionHasActiveRequest && !chatRemoteJobCreating || chatTranscriptProgressActive && !chatRemoteJobCreating"
     },
     {
         "key": "enter",
@@ -3426,7 +3426,7 @@
     {
         "key": "delete",
         "command": "-workbench.action.chat.restoreCheckpoint",
-        "when": "inChat && !chatIsReadonly && !inChatQuestionCarousel && !textInputFocus"
+        "when": "inChat && !chatIsReadonly && !inChatQuestionCarousel && !inputFocus && !textInputFocus"
     },
     {
         "key": "ctrl+alt+win+/",
@@ -3447,6 +3447,11 @@
         "key": "ctrl+shift+enter",
         "command": "-workbench.action.chat.sendToNewChat",
         "when": "chatInputHasText && inChatInput"
+    },
+    {
+        "key": "ctrl+alt+i",
+        "command": "-workbench.action.chat.showUpdateRequired",
+        "when": "workbench.panel.chat.updateRequired.active"
     },
     {
         "key": "ctrl+i",
@@ -3481,12 +3486,12 @@
     {
         "key": "delete",
         "command": "-workbench.action.chat.undoEdits",
-        "when": "inChat && !chatIsReadonly && !inChatQuestionCarousel && !textInputFocus"
+        "when": "inChat && !chatIsReadonly && !inChatQuestionCarousel && !inputFocus && !textInputFocus"
     },
     {
         "key": "ctrl+shift+space",
         "command": "-workbench.action.chat.voiceInputMode.holdToTalk",
-        "when": "agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput"
+        "when": "agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput || chatIsEnabled && config.agents.voice.enabled && inChatInput && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && config.agents.voice.useBYOKVoiceModel =~ /\\S/"
     },
     {
         "key": "ctrl+w",
@@ -3593,7 +3598,7 @@
     {
         "key": "shift+f11",
         "command": "-workbench.action.debug.stepOut",
-        "when": "debugState == 'stopped'"
+        "when": "threadHasMultipleStackFrames && debugState == 'stopped'"
     },
     {
         "key": "f10",
@@ -3883,7 +3888,7 @@
     {
         "key": "ctrl+shift+a",
         "command": "-workbench.action.openAgentsWindow",
-        "when": "config.chat.agent.enabled && !accessibilityModeEnabled && !chatSetupDisabledInWorkspace && !chatSetupHidden && !isAuxiliaryWindow && !isSessionsWindow",
+        "when": "chatHasCreatedSessionInAgentsWindow && config.chat.agent.enabled && !accessibilityModeEnabled && !chatSetupDisabledInWorkspace && !chatSetupHidden && !isAuxiliaryWindow && !isSessionsWindow",
         "args": {
             "source": "keyboardShortcut"
         }
@@ -3891,7 +3896,7 @@
     {
         "key": "ctrl+shift+alt+a",
         "command": "-workbench.action.openAgentsWindow",
-        "when": "accessibilityModeEnabled && config.chat.agent.enabled && !chatSetupDisabledInWorkspace && !chatSetupHidden && !isAuxiliaryWindow && !isSessionsWindow",
+        "when": "accessibilityModeEnabled && chatHasCreatedSessionInAgentsWindow && config.chat.agent.enabled && !chatSetupDisabledInWorkspace && !chatSetupHidden && !isAuxiliaryWindow && !isSessionsWindow",
         "args": {
             "source": "keyboardShortcut"
         }
@@ -4684,12 +4689,12 @@
     {
         "key": "delete",
         "command": "-agentSession.archive",
-        "when": "agentSessionsViewerFocused && !agentSessionIsArchived"
+        "when": "agentSessionsViewerFocused && !agentSessionIsArchived && !agentSessionIsChild"
     },
     {
         "key": "f2",
         "command": "-agentSession.rename",
-        "when": "agentSessionsViewerFocused && !agentSessionHasMultipleSelected && chatSessionType == 'local' || agentSessionsViewerFocused && !agentSessionHasMultipleSelected && chatSessionType =~ /^agent-host-/ || agentSessionsViewerFocused && !agentSessionHasMultipleSelected && chatSessionType =~ /^remote-/"
+        "when": "agentSessionsViewerFocused && !agentSessionHasMultipleSelected && !agentSessionIsChild && chatSessionType == 'local' || agentSessionsViewerFocused && !agentSessionHasMultipleSelected && !agentSessionIsChild && chatSessionType =~ /^agent-host-/ || agentSessionsViewerFocused && !agentSessionHasMultipleSelected && !agentSessionIsChild && chatSessionType =~ /^remote-/"
     },
     {
         "key": "f2",
@@ -4699,7 +4704,12 @@
     {
         "key": "shift+delete",
         "command": "-agentSession.unarchive",
-        "when": "agentSessionIsArchived && agentSessionsViewerFocused"
+        "when": "agentSessionIsArchived && agentSessionsViewerFocused && !agentSessionIsChild"
+    },
+    {
+        "key": "ctrl+shift+m",
+        "command": "-agentsVoice.toggleMute",
+        "when": "agentsVoiceConnected && agentsVoiceEntitled && agentsVoiceInitiatedHere && chatInputHasFocus && chatIsEnabled && config.agents.voice.enabled || agentsVoiceConnected && agentsVoiceEntitled && chatInputHasFocus && chatIsEnabled && config.agents.voice.enabled && !isSessionsWindow || agentsVoiceConnected && agentsVoiceInitiatedHere && chatInputHasFocus && chatIsEnabled && config.agents.voice.enabled && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceConnected && chatInputHasFocus && chatIsEnabled && config.agents.voice.enabled && !isSessionsWindow && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceConnected && agentsVoiceEntitled && agentsVoiceInitiatedHere && chatInputHasFocus && chatIsEnabled && config.agents.voice.enabled && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceConnected && agentsVoiceEntitled && chatInputHasFocus && chatIsEnabled && config.agents.voice.enabled && !isSessionsWindow && config.agents.voice.useBYOKVoiceModel =~ /\\S/"
     },
     {
         "key": "ctrl+right",
@@ -4879,7 +4889,7 @@
     {
         "key": "ctrl+i",
         "command": "-workbench.action.chat.toggleSpeechToText",
-        "when": "chatIsEnabled && chatSpeechToTextConfigured && inChatInput && !editorFocus && !notebookEditorFocused"
+        "when": "chatIsEnabled && chatSpeechToTextConfigured && inChatInput && !chatTranscriptProgressActive && !editorFocus && !notebookEditorFocused"
     },
     {
         "key": "escape",
@@ -5459,9 +5469,9 @@
         "when": "editorTextFocus && !operationInProgress && resourceScheme == 'file'"
     },
     {
-        "key": "ctrl+k v",
-        "command": "-markdown.showPreviewToSide",
-        "when": "editorFocus && !notebookEditorFocused && editorLangId =~ /^(markdown|prompt|instructions|chatagent|skill)$/"
+        "key": "ctrl+space",
+        "command": "-markdown.editor.triggerSuggest",
+        "when": "markdownEditorFocus && activeCustomEditorId == 'vscode.markdown.editor'"
     },
     {
         "key": "shift+alt+f12",
@@ -5479,9 +5489,9 @@
         "when": "editorTextFocus && isInDiffEditor && isInDiffRightEditor && !operationInProgress && resourceScheme == 'git'"
     },
     {
-        "key": "ctrl+shift+v",
-        "command": "-markdown.togglePreview",
-        "when": "!terminalFocus && activeCustomEditorId == 'vscode.markdown.preview.editor' || editorFocus && !notebookEditorFocused && !terminalFocus && resourceLangId =~ /^(markdown|prompt|instructions|chatagent|skill)$/"
+        "key": "f2",
+        "command": "-markdown.editor.rename",
+        "when": "markdownEditorFocus && activeCustomEditorId == 'vscode.markdown.editor'"
     },
     {
         "key": "f4",
@@ -5494,9 +5504,9 @@
         "when": "editorTextFocus && !operationInProgress && resourceScheme == 'file'"
     },
     {
-        "key": "ctrl+b",
-        "command": "-markdown.editor.cursorLeft",
-        "when": "false"
+        "key": "ctrl+k v",
+        "command": "-markdown.showPreviewToSide",
+        "when": "editorFocus && !notebookEditorFocused && editorLangId =~ /^(markdown|prompt|instructions|chatagent|skill)$/"
     },
     {
         "key": "shift+f4",
@@ -5504,14 +5514,24 @@
         "when": "reference-list.hasResult && references-view.canNavigate"
     },
     {
-        "key": "left",
-        "command": "-markdown.editor.cursorLeft",
-        "when": "markdownEditorFocus && activeCustomEditorId == 'vscode.markdown.editor'"
+        "key": "ctrl+shift+v",
+        "command": "-markdown.togglePreview",
+        "when": "!terminalFocus && activeCustomEditorId == 'vscode.markdown.preview.editor' || editorFocus && !notebookEditorFocused && !terminalFocus && resourceLangId =~ /^(markdown|prompt|instructions|chatagent|skill)$/"
     },
     {
         "key": "shift+alt+h",
         "command": "-references-view.showCallHierarchy",
         "when": "editorHasCallHierarchyProvider"
+    },
+    {
+        "key": "ctrl+b",
+        "command": "-markdown.editor.cursorLeft",
+        "when": "false"
+    },
+    {
+        "key": "left",
+        "command": "-markdown.editor.cursorLeft",
+        "when": "markdownEditorFocus && activeCustomEditorId == 'vscode.markdown.editor'"
     },
     {
         "key": "ctrl+f",
@@ -5784,6 +5804,66 @@
         "when": "false"
     },
     {
+        "key": "shift+alt+up",
+        "command": "-markdown.editor.copyLinesUp",
+        "when": "false"
+    },
+    {
+        "key": "shift+alt+up",
+        "command": "-markdown.editor.copyLinesUp",
+        "when": "markdownEditorFocus && activeCustomEditorId == 'vscode.markdown.editor'"
+    },
+    {
+        "key": "ctrl+shift+alt+up",
+        "command": "-markdown.editor.copyLinesUp",
+        "when": "false"
+    },
+    {
+        "key": "shift+alt+down",
+        "command": "-markdown.editor.copyLinesDown",
+        "when": "false"
+    },
+    {
+        "key": "shift+alt+down",
+        "command": "-markdown.editor.copyLinesDown",
+        "when": "markdownEditorFocus && activeCustomEditorId == 'vscode.markdown.editor'"
+    },
+    {
+        "key": "ctrl+shift+alt+down",
+        "command": "-markdown.editor.copyLinesDown",
+        "when": "false"
+    },
+    {
+        "key": "alt+up",
+        "command": "-markdown.editor.moveLinesUp",
+        "when": "markdownEditorFocus && activeCustomEditorId == 'vscode.markdown.editor'"
+    },
+    {
+        "key": "alt+down",
+        "command": "-markdown.editor.moveLinesDown",
+        "when": "markdownEditorFocus && activeCustomEditorId == 'vscode.markdown.editor'"
+    },
+    {
+        "key": "shift+win+k",
+        "command": "-markdown.editor.deleteLines",
+        "when": "false"
+    },
+    {
+        "key": "ctrl+shift+k",
+        "command": "-markdown.editor.deleteLines",
+        "when": "markdownEditorFocus && activeCustomEditorId == 'vscode.markdown.editor'"
+    },
+    {
+        "key": "ctrl+j",
+        "command": "-markdown.editor.joinLines",
+        "when": "false"
+    },
+    {
+        "key": "win+e",
+        "command": "-markdown.editor.toggleLocked",
+        "when": "false"
+    },
+    {
         "key": "win+z",
         "command": "-markdown.editor.undo",
         "when": "false"
@@ -5895,10 +5975,6 @@
     {
         "key": "alt+p",
         "command": "-csharp-dev-tools.advancedSearch"
-    },
-    {
-        "key": "alt+w",
-        "command": "-csharp-dev-tools.openWalkthroughs"
     },
     {
         "key": "ctrl+shift+f5",
@@ -6015,6 +6091,21 @@
         "command": "-diffEditor.exitCompareMove",
         "when": "comparingMovedCode"
     },
+    {
+        "key": "ctrl+shift+space",
+        "command": "-agentsVoice.startVoiceInChat",
+        "when": "false && false && inChatInput || false && inChatInput && chatIsEnabled && config.agents.voice.enabled && !agentsVoiceEntitled && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || false && inChatInput && chatIsEnabled && config.agents.voice.enabled && !agentsVoiceEntitled && !chatSpeechToTextConfigured && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || inChatInput && !agentsVoiceConnected && chatIsEnabled && config.agents.voice.enabled && !agentsVoiceEntitled && !chatSpeechToTextConfigured && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || inChatInput && !agentsVoiceConnected && chatIsEnabled && config.agents.voice.enabled && !agentsVoiceEntitled && !config.agents.voice.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || inChatInput && !agentsVoiceConnected && chatIsEnabled && config.agents.voice.enabled && !agentsVoiceEntitled && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || inChatInput && !agentsVoiceConnected && chatIsEnabled && config.agents.voice.enabled && !agentsVoiceEntitled && !chatSpeechToTextConfigured && !config.agents.voice.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || inChatInput && !agentsVoiceConnected && chatIsEnabled && config.agents.voice.enabled && !agentsVoiceEntitled && !chatSpeechToTextConfigured && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || inChatInput && !agentsVoiceConnected && chatIsEnabled && config.agents.voice.enabled && !agentsVoiceEntitled && !config.agents.voice.showButton && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || inChatInput && !agentsVoiceEntitled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !chatIsEnabled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !config.agents.voice.enabled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !config.agents.voice.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || false && false && inChatInput && !agentsVoiceConnected || false && false && inChatInput && !agentsVoiceEntitled || false && inChatInput && !agentsVoiceConnected && chatIsEnabled && config.agents.voice.enabled && !agentsVoiceEntitled && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || false && inChatInput && !agentsVoiceConnected && chatIsEnabled && config.agents.voice.enabled && !agentsVoiceEntitled && !chatSpeechToTextConfigured && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || chatIsEnabled && config.agents.voice.enabled && inChatInput && chatIsEnabled && config.agents.voice.enabled && !agentsVoiceEntitled && !config.agents.voice.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || chatIsEnabled && config.agents.voice.enabled && inChatInput && chatIsEnabled && config.agents.voice.enabled && !agentsVoiceEntitled && !chatSpeechToTextConfigured && !config.agents.voice.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || chatIsEnabled && config.agents.voice.enabled && inChatInput && chatIsEnabled && config.agents.voice.enabled && !agentsVoiceEntitled && !config.agents.voice.showButton && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || chatIsEnabled && config.agents.voice.enabled && inChatInput && chatIsEnabled && config.agents.voice.enabled && !agentsVoiceEntitled && !chatSpeechToTextConfigured && !config.agents.voice.showButton && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || inChatInput && !agentsVoiceConnected && !agentsVoiceEntitled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !chatIsEnabled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !chatSpeechToTextConfigured && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !config.agents.voice.enabled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !config.agents.voice.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceEntitled && !chatIsEnabled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceEntitled && !chatSpeechToTextConfigured && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceEntitled && !config.agents.voice.enabled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceEntitled && !config.agents.voice.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceEntitled && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !chatIsEnabled && !chatSpeechToTextConfigured && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !chatIsEnabled && !config.agents.voice.enabled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !chatIsEnabled && !config.agents.voice.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !chatIsEnabled && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !chatSpeechToTextConfigured && !config.agents.voice.enabled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !chatSpeechToTextConfigured && !config.agents.voice.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !config.agents.voice.enabled && !config.agents.voice.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !config.agents.voice.enabled && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !config.agents.voice.showButton && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || false && false && inChatInput && !agentsVoiceConnected && !agentsVoiceEntitled || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !config.agents.voice.showButton || chatIsEnabled && config.agents.voice.enabled && inChatInput && !config.agents.voice.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || inChatInput && !agentsVoiceConnected && !agentsVoiceEntitled && !chatIsEnabled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !agentsVoiceEntitled && !chatSpeechToTextConfigured && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !agentsVoiceEntitled && !config.agents.voice.enabled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !agentsVoiceEntitled && !config.agents.voice.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !agentsVoiceEntitled && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !chatIsEnabled && !chatSpeechToTextConfigured && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !chatIsEnabled && !config.agents.voice.enabled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !chatIsEnabled && !config.agents.voice.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !chatIsEnabled && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !chatSpeechToTextConfigured && !config.agents.voice.enabled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !chatSpeechToTextConfigured && !config.agents.voice.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !chatSpeechToTextConfigured && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !config.agents.voice.enabled && !config.agents.voice.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !config.agents.voice.enabled && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceConnected && !config.agents.voice.showButton && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceEntitled && !chatIsEnabled && !chatSpeechToTextConfigured && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceEntitled && !chatIsEnabled && !config.agents.voice.enabled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceEntitled && !chatIsEnabled && !config.agents.voice.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceEntitled && !chatIsEnabled && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceEntitled && !chatSpeechToTextConfigured && !config.agents.voice.enabled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceEntitled && !chatSpeechToTextConfigured && !config.agents.voice.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceEntitled && !chatSpeechToTextConfigured && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceEntitled && !config.agents.voice.enabled && !config.agents.voice.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceEntitled && !config.agents.voice.enabled && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !agentsVoiceEntitled && !config.agents.voice.showButton && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !chatIsEnabled && !chatSpeechToTextConfigured && !config.agents.voice.enabled && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !chatIsEnabled && !chatSpeechToTextConfigured && !config.agents.voice.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !chatIsEnabled && !chatSpeechToTextConfigured && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !chatIsEnabled && !config.agents.voice.enabled && !config.agents.voice.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !chatIsEnabled && !config.agents.voice.enabled && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !chatIsEnabled && !config.agents.voice.showButton && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !chatSpeechToTextConfigured && !config.agents.voice.enabled && !config.agents.voice.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !chatSpeechToTextConfigured && !config.agents.voice.enabled && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !chatSpeechToTextConfigured && !config.agents.voice.showButton && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || inChatInput && !config.agents.voice.enabled && !config.agents.voice.showButton && !config.dictation.showButton && agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && !(config.agents.voice.useBYOKVoiceModel =~ /\\S/) || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !chatSpeechToTextConfigured || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !config.agents.voice.showButton || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !config.dictation.showButton || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !chatSpeechToTextConfigured && !config.agents.voice.showButton || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !config.agents.voice.showButton && !config.dictation.showButton || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !config.agents.voice.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !chatSpeechToTextConfigured && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !config.agents.voice.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || chatIsEnabled && config.agents.voice.enabled && inChatInput && !chatSpeechToTextConfigured && !config.agents.voice.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || chatIsEnabled && config.agents.voice.enabled && inChatInput && !config.agents.voice.showButton && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !chatSpeechToTextConfigured && !config.agents.voice.showButton || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !chatSpeechToTextConfigured && !config.dictation.showButton || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !chatSpeechToTextConfigured && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !config.agents.voice.showButton && !config.dictation.showButton || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !config.agents.voice.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !chatSpeechToTextConfigured && !config.agents.voice.showButton && !config.dictation.showButton || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !chatSpeechToTextConfigured && !config.agents.voice.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !config.agents.voice.showButton && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !chatSpeechToTextConfigured && !config.agents.voice.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !chatSpeechToTextConfigured && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !config.agents.voice.showButton && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || chatIsEnabled && config.agents.voice.enabled && inChatInput && !chatSpeechToTextConfigured && !config.agents.voice.showButton && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !chatSpeechToTextConfigured && !config.agents.voice.showButton && !config.dictation.showButton || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !chatSpeechToTextConfigured && !config.agents.voice.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !chatSpeechToTextConfigured && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !config.agents.voice.showButton && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !chatSpeechToTextConfigured && !config.agents.voice.showButton && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !chatSpeechToTextConfigured && !config.agents.voice.showButton && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/ || agentsVoiceEntitled && chatIsEnabled && config.agents.voice.enabled && inChatInput && !agentsVoiceConnected && !chatSpeechToTextConfigured && !config.agents.voice.showButton && !config.dictation.showButton && config.agents.voice.useBYOKVoiceModel =~ /\\S/"
+    },
+    {
+        "key": "enter",
+        "command": "-workbench.action.chat.queueMessage",
+        "when": "chatInputHasText && inChatInput && !chatInputBlocked && !chatTranscriptProgressActive && chatEditingSentRequest == 'q' && chatEditingSentRequest != 's' || chatInputHasText && inChatInput && !chatInputBlocked && !chatTranscriptProgressActive && chatEditingSentRequest == 'q' && chatEditingSentRequest == 'st' && chatEditingSentRequest != 's' || chatInputHasText && chatSessionRequestInProgress && inChatInput && !chatInputBlocked && !chatTranscriptProgressActive && chatEditingSentRequest == 'q' && chatEditingSentRequest != 's' || chatInputHasText && chatSessionRequestInProgress && inChatInput && !chatInputBlocked && !chatTranscriptProgressActive && chatEditingSentRequest != 'q' && chatEditingSentRequest != 's' && chatEditingSentRequest != 'st' && config.chat.requestQueuing.defaultAction != 'steer'"
+    },
+    {
+        "key": "enter",
+        "command": "-workbench.action.chat.steerWithMessage",
+        "when": "chatInputHasText && inChatInput && !chatInputBlocked && !chatTranscriptProgressActive && chatEditingSentRequest == 'st' && chatEditingSentRequest != 's' || chatInputHasText && inChatInput && !chatInputBlocked && !chatTranscriptProgressActive && chatEditingSentRequest == 'q' && chatEditingSentRequest == 'st' && chatEditingSentRequest != 's' || chatInputHasText && chatSessionRequestInProgress && inChatInput && !chatInputBlocked && !chatTranscriptProgressActive && chatEditingSentRequest == 'st' && chatEditingSentRequest != 's' || chatInputHasText && chatSessionRequestInProgress && inChatInput && !chatInputBlocked && !chatTranscriptProgressActive && config.chat.requestQueuing.defaultAction == 'steer' && chatEditingSentRequest != 'q' && chatEditingSentRequest != 's' && chatEditingSentRequest != 'st'"
+    },
     {},
     {
         "key": "escape",
@@ -6085,10 +6176,6 @@
     },
     {
         "key": "ctrl+tab",
-        "command": "workbench.action.showEditorsInGroup",
-    },
-    {
-        "key": "shift+tab",
         "command": "workbench.action.showAllEditors"
     },
     {
@@ -6214,28 +6301,79 @@
     },
     {
         "key": "up",
-        "command": "list.focusUp",
-        "when": "!inputFocus && filesExplorerFocus"
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                "list.toggleSelection",
+                "list.focusUp",
+                "list.toggleSelection"
+            ]
+        },
+        "when": "filesExplorerFocus && !inputFocus"
     },
     {
-        "key": "ctrl+u",
-        "command": "list.focusParent",
-        "when": "!inputFocus && filesExplorerFocus"
+        "key": "ctrl+up",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                "list.toggleSelection",
+                "list.focusUp",
+                "list.focusUp",
+                "list.focusUp",
+                "list.focusUp",
+                "list.focusUp",
+                "list.toggleSelection"
+            ]
+        },
+        "when": "filesExplorerFocus && !inputFocus"
+    },
+    {
+        "key": "shift+up",
+        "command": "list.expandSelectionUp",
+        "when": "filesExplorerFocus && !inputFocus"
     },
     {
         "key": "down",
-        "command": "list.focusDown",
-        "when": "!inputFocus && filesExplorerFocus"
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                "list.toggleSelection",
+                "list.focusDown",
+                "list.toggleSelection"
+            ]
+        },
+        "when": "filesExplorerFocus && !inputFocus"
+    },
+    {
+        "key": "ctrl+down",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                "list.toggleSelection",
+                "list.focusDown",
+                "list.focusDown",
+                "list.focusDown",
+                "list.focusDown",
+                "list.focusDown",
+                "list.toggleSelection"
+            ]
+        },
+        "when": "filesExplorerFocus && !inputFocus"
+    },
+    {
+        "key": "shift+down",
+        "command": "list.expandSelectionDown",
+        "when": "filesExplorerFocus && !inputFocus"
     },
     {
         "key": "left",
         "command": "list.collapse",
-        "when": "!inputFocus && filesExplorerFocus"
+        "when": "filesExplorerFocus && !inputFocus"
     },
     {
         "key": "right",
         "command": "list.expand",
-        "when": "!inputFocus && filesExplorerFocus"
+        "when": "filesExplorerFocus && !inputFocus"
     },
     {
         "key": "ctrl+n",
@@ -6288,16 +6426,6 @@
         "when": "filesExplorerFocus && foldersViewVisible && !inputFocus"
     },
     {
-        "key": "ctrl+g",
-        "command": "workbench.view.scm",
-        "when": "activeViewlet != 'workbench.view.scm'"
-    },
-    {
-        "key": "ctrl+g",
-        "command": "workbench.action.closeSidebar",
-        "when": "activeViewlet == 'workbench.view.scm'"
-    },
-    {
         "key": "ctrl+d",
         "command": "workbench.view.debug",
         "when": "activeAuxiliary != 'workbench.view.debug'"
@@ -6331,17 +6459,12 @@
         "when": "terminalFocus && terminalHasBeenCreated || terminalFocus && terminalProcessSupported"
     },
     {
-        "key": "ctrl+v",
-        "command": "workbench.action.terminal.pastePwsh",
-        "when": "terminalFocus && !accessibilityModeEnabled && terminalShellType == 'pwsh'"
-    },
-    {
         "key": "ctrl+s",
-        "command": "workbench.action.files.save"
+        "command": "workbench.action.files.save",
     },
     {
         "key": "ctrl+shift+s",
-        "command": "workbench.action.files.saveFiles"
+        "command": "workbench.action.files.saveFiles",
     },
     {
         "key": "ctrl+r",
@@ -6659,5 +6782,5 @@
         "key": "ctrl+shift+f5",
         "command": "workbench.action.debug.restart",
         "when": "inDebugMode"
-    }
+    },
 ]

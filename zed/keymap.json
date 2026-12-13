@@ -1,0 +1,311 @@
+[
+  {
+    "use_key_equivalents": true,
+    "bindings": {
+      "up": "menu::SelectPrevious",
+      "down": "menu::SelectNext",
+      "enter": "menu::Confirm",
+      "escape": "menu::Cancel",
+    },
+  },
+  {
+    "context": "Prompt",
+    "bindings": {
+      "left": "menu::SelectPrevious",
+      "right": "menu::SelectNext",
+    },
+  },
+  {
+    "context": "menu && !Editor",
+    "bindings": {
+      "right": "menu::SelectChild",
+      "left": "menu::SelectParent",
+    },
+  },
+  {
+    "context": "MarkdownPreview",
+    "bindings": {
+      "up": "markdown::ScrollUp",
+      "down": "markdown::ScrollDown",
+      "pageup": "markdown::ScrollPageUp",
+      "pagedown": "markdown::ScrollPageDown",
+    },
+  },
+  {
+    "context": "FileFinder || (FileFinder > Picker > Editor)",
+    "bindings": {
+      "shift-.": "command_palette::Toggle",
+    },
+  },
+
+  {
+    "context": "Editor",
+    "use_key_equivalents": true,
+    "bindings": {
+      "up": "editor::MoveUp",
+      "shift-up": "editor::SelectUp",
+      "down": "editor::MoveDown",
+      "shift-down": "editor::SelectDown",
+      "left": "editor::MoveLeft",
+      "ctrl-left": "editor::MoveToPreviousWordStart",
+      "shift-left": "editor::SelectLeft",
+      "ctrl-shift-left": "editor::SelectToPreviousWordStart",
+      "right": "editor::MoveRight",
+      "ctrl-right": "editor::MoveToNextWordEnd",
+      "shift-right": "editor::SelectRight",
+      "ctrl-shift-right": "editor::SelectToNextWordEnd",
+
+      "tab": "editor::Tab",
+      "end": ["editor::MoveToEndOfLine", { "stop_at_soft_wraps": true }],
+      "ctrl-end": "editor::MoveToEnd",
+      "shift-end": [
+        "editor::SelectToEndOfLine",
+        { "stop_at_soft_wraps": true },
+      ],
+      "ctrl-shift-end": "editor::SelectToEnd",
+      "home": [
+        "editor::MoveToBeginningOfLine",
+        { "stop_at_soft_wraps": true, "stop_at_indent": true },
+      ],
+      "ctrl-home": "editor::MoveToBeginning",
+      "shift-home": [
+        "editor::SelectToBeginningOfLine",
+        { "stop_at_soft_wraps": true, "stop_at_indent": true },
+      ],
+      "ctrl-shift-home": "editor::SelectToBeginning",
+
+      "alt-z": "editor::Redo",
+      "ctrl-z": "editor::Undo",
+      "ctrl-x": "editor::Cut",
+      "ctrl-c": "editor::Copy",
+      "ctrl-v": "editor::Paste",
+      "ctrl-a": "editor::SelectAll",
+      "backspace": "editor::Backspace",
+    },
+  },
+  {
+    "context": "Editor && mode == full",
+    "use_key_equivalents": true,
+    "bindings": {
+      "escape": ["pane::CloseActiveItem", { "close_pinned": true }],
+      "shift-escape": ["pane::CloseAllItems", { "close_pinned": true }],
+
+      "ctrl-r": "editor::Rename",
+
+      "ctrl-/": [
+        "editor::ToggleComments",
+        { "advance_downwards": false, "comment_empty_lines": true },
+      ],
+      "alt-up": "editor::MoveLineUp",
+      "ctrl-up": ["editor::MoveUpByLines", { "lines": 10 }],
+      "alt-down": "editor::MoveLineDown",
+      "ctrl-down": ["editor::MoveDownByLines", { "lines": 10 }],
+      "alt-left": "editor::Outdent",
+      "ctrl-shift-up": ["editor::SelectUpByLines", { "lines": 10 }],
+      "alt-right": "editor::Indent",
+      "ctrl-shift-down": ["editor::SelectDownByLines", { "lines": 10 }],
+
+      "pageup": ["editor::AddSelectionAbove", { "skip_soft_wrap": true }],
+      "pagedown": ["editor::AddSelectionBelow", { "skip_soft_wrap": true }],
+      "ctrl-w": ["editor::SelectNext", { "replace_newest": false }],
+      "ctrl-shift-w": "editor::SelectAllMatches",
+
+      "ctrl-pageup": "pane::GoForward",
+      "ctrl-pagedown": "pane::GoBack",
+
+      "alt-j": "editor::GoToImplementation",
+      "ctrl-j": "editor::GoToDefinition",
+      "ctrl-space": "editor::ShowCompletions",
+      "ctrl-shift-space": "editor::ShowSignatureHelp",
+
+      "f9": "editor::ToggleBreakpoint",
+      "alt-f9": "editor::EditLogBreakpoint",
+    },
+  },
+  {
+    "context": "Editor && (mode == full || mode == auto_height)",
+    "use_key_equivalents": true,
+    "bindings": {
+      "enter": "editor::Newline",
+      "shift-enter": "editor::Newline",
+    },
+  },
+  {
+    "context": "Editor && mode == full && (showing_completions || showing_code_actions || showing_signature_help || renaming || multiple_selections)",
+    "bindings": {
+      "escape": "editor::Cancel",
+      "shift-escape": null,
+    },
+  },
+  {
+    "context": "Editor && (showing_completions || showing_code_actions)",
+    "bindings": {
+      "up": "editor::ContextMenuPrevious",
+      "down": "editor::ContextMenuNext",
+    },
+  },
+  {
+    "context": "Editor && showing_signature_help",
+    "bindings": {
+      "up": "editor::SignatureHelpNext",
+      "down": "editor::SignatureHelpPrevious",
+    },
+  },
+  {
+    "context": "Editor && showing_completions",
+    "bindings": {
+      "tab": "editor::ConfirmCompletion",
+    },
+  },
+  {
+    "context": "Editor && showing_code_actions",
+    "bindings": {
+      "enter": "editor::ConfirmCodeAction",
+    },
+  },
+  {
+    "context": "Editor && showing_signature_help && !showing_completions",
+    "bindings": {
+      "up": "editor::SignatureHelpNext",
+      "down": "editor::SignatureHelpPrevious",
+    },
+  },
+  {
+    "context": "Editor && renaming",
+    "bindings": {
+      "enter": "editor::ConfirmRename",
+    },
+  },
+
+  {
+    "context": "Workspace",
+    "use_key_equivalents": true,
+    "bindings": {
+      "ctrl-q": "file_finder::Toggle",
+      "ctrl-tab": "tab_switcher::Toggle",
+
+      "ctrl-s": "workspace::Save",
+      "ctrl-shift-s": "workspace::SaveAll",
+
+      "ctrl-m": "workspace::ToggleZoom",
+
+      "ctrl-alt-up": [
+        "workspace::MoveItemToPaneInDirection",
+        { "direction": "up" },
+      ],
+      "ctrl-alt-down": [
+        "workspace::MoveItemToPaneInDirection",
+        { "direction": "down" },
+      ],
+      "ctrl-alt-left": [
+        "workspace::MoveItemToPaneInDirection",
+        { "direction": "left" },
+      ],
+      "ctrl-alt-right": [
+        "workspace::MoveItemToPaneInDirection",
+        { "direction": "right" },
+      ],
+
+      "ctrl-e": "project_panel::Toggle",
+      "ctrl-d": "debug_panel::Toggle",
+      "ctrl-p": "diagnostics::Deploy",
+      "ctrl-f": "pane::DeploySearch",
+      "ctrl-t": "workspace::NewCenterTerminal",
+
+      "f5": "debugger::Start",
+      "ctrl-f5": "task::Rerun",
+    },
+  },
+
+  {
+    "context": "Workspace && debugger_stopped",
+    "bindings": {
+      "f5": "debugger::Continue",
+      "f10": "debugger::StepOver",
+      "f11": "debugger::StepInto",
+      "f12": "debugger::StepOut",
+    },
+  },
+  {
+    "context": "Workspace && debugger_running",
+    "bindings": {
+      "f5": null,
+      "f6": "debugger::Pause",
+    },
+  },
+  {
+    "context": "Workspace && debugger_session",
+    "bindings": {
+      "shift-f5": "debugger::Stop",
+      "ctrl-shift-f5": "debugger::Restart",
+    },
+  },
+
+  {
+    "context": "ProjectPanel && not_editing",
+    "use_key_equivalents": true,
+    "bindings": {
+      "left": "project_panel::CollapseSelectedEntry",
+      "right": "project_panel::ExpandSelectedEntry",
+      "ctrl-up": ["workspace::SendKeystrokes", "up up up up up"],
+      "shift-up": "menu::SelectPrevious",
+      "ctrl-down": ["workspace::SendKeystrokes", "down down down down down"],
+      "shift-down": "menu::SelectNext",
+
+      "ctrl-n": "project_panel::NewFile",
+      "ctrl-f": "project_panel::NewDirectory",
+      "ctrl-r": "project_panel::Rename",
+      "ctrl-x": "project_panel::Cut",
+      "ctrl-c": "project_panel::Copy",
+      "ctrl-v": "project_panel::Paste",
+
+      "enter": "project_panel::OpenPermanent",
+
+      "delete": ["project_panel::Trash", { "skip_prompt": true }],
+      "shift-delete": ["project_panel::Delete", { "skip_prompt": true }],
+    },
+  },
+
+  {
+    "context": "Terminal",
+    "use_key_equivalents": true,
+    "bindings": {
+      "up": ["terminal::SendKeystroke", "up"],
+      "down": ["terminal::SendKeystroke", "down"],
+      "enter": ["terminal::SendKeystroke", "enter"],
+
+      "escape": ["pane::CloseActiveItem", { "close_pinned": true }],
+      "shift-escape": ["pane::CloseAllItems", { "close_pinned": true }],
+
+      "ctrl-v": "terminal::Paste",
+    },
+  },
+  {
+    "context": "Terminal && selection",
+    "bindings": {
+      "ctrl-c": "terminal::Copy",
+    },
+  },
+
+  {
+    "context": "ProjectSearchBar > Editor || ProjectSearchView || MarkdownPreview",
+    "bindings": {
+      "escape": ["pane::CloseActiveItem", { "close_pinned": true }],
+      "shift-escape": ["pane::CloseAllItems", { "close_pinned": true }],
+    },
+  },
+  {
+    "context": "ProjectSearchBar && !in_replace > Editor",
+    "bindings": {
+      "enter": "project_search::ToggleFocus",
+      "up": "project_search::ToggleFocus",
+      "ctrl-up": "project_search::ToggleFocus",
+      "down": "project_search::ToggleFocus",
+      "ctrl-down": "project_search::ToggleFocus",
+      "left": "project_search::ToggleFocus",
+      "ctrl-left": "project_search::ToggleFocus",
+      "right": "project_search::ToggleFocus",
+      "ctrl-right": "project_search::ToggleFocus",
+    },
+  },
+]

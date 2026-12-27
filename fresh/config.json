@@ -1,0 +1,1002 @@
+{
+    "version": 1,
+    "lsp": {
+        "csharp": {
+            "auto_start": true
+        },
+        "python": {
+            "auto_start": true
+        },
+        "javascript": {
+            "auto_start": true
+        },
+        "typescript": {
+            "auto_start": true
+        }
+    },
+    "file_explorer": {
+        "auto_open_on_last_buffer_close": false,
+        "side": "right",
+        "show_hidden": true,
+        "show_gitignored": false,
+        "preview_tabs": false,
+        "compact_directories": false
+    },
+    "check_for_updates": false,
+    "theme": "gruvbox-black.json",
+    "editor": {
+        "rulers": [
+            100
+        ],
+        "set_window_title": false,
+        "use_terminal_bg": true,
+        "tab_size": 4,
+        "menu_bar_mnemonics": false,
+        "line_wrap": false,
+        "show_tab_bar": false,
+        "show_menu_bar": false,
+        "show_tilde": false,
+        "show_status_bar": false,
+        "show_vertical_scrollbar": false,
+        "show_horizontal_scrollbar": false,
+        "enable_inlay_hints": false,
+        "enable_semantic_tokens_full": true,
+        "smooth_scroll": false,
+        "cursor_jump_animation": false,
+        "cursor_style": "blinking_block",
+        "rainbow_brackets": false,
+        "viewport_edge_fade": false,
+        "highlight_current_line": true,
+        "highlight_matching_brackets": false,
+        "whitespace_show": true,
+        "whitespace_tabs_inner": false,
+        "whitespace_tabs_leading": false,
+        "whitespace_tabs_trailing": true,
+        "whitespace_spaces_trailing": true,
+        "animations": false,
+        "completion_popup_auto_show": true,
+        "diagnostics_inline_text": true,
+        "indentation_guide": "all"
+    },
+    "plugins": {
+        "csharp_support": {
+            "enabled": false
+        },
+        "welcome_screen": {
+            "enabled": false
+        }
+    },
+    "warnings": {
+        "show_status_indicator": false
+    },
+    "workspace_trust": {
+        "default_level": "trusted"
+    },
+    "keybindings": [],
+    "keybinding_maps": {
+        "custom": {
+            "inherits": null,
+            "bindings": [
+                // editor
+                {
+                    "key": "escape",
+                    "modifiers": [],
+                    "action": "menu_close",
+                    "when": "menu"
+                },
+                {
+                    "key": "escape",
+                    "modifiers": [],
+                    "action": "popup_cancel",
+                    "when": "popup"
+                },
+                {
+                    "key": "escape",
+                    "modifiers": [],
+                    "action": "prompt_cancel",
+                    "when": "prompt"
+                },
+                {
+                    "key": "escape",
+                    "modifiers": [],
+                    "action": "close_settings",
+                    "when": "settings"
+                },
+                {
+                    "key": "escape",
+                    "modifiers": [],
+                    "action": "completion_dismiss",
+                    "when": "completion"
+                },
+                {
+                    "key": "escape",
+                    "modifiers": [
+                        "shift"
+                    ],
+                    "action": "close_all_buffers",
+                    "when": "normal"
+                },
+                {
+                    "key": "escape",
+                    "modifiers": [],
+                    "action": "file_explorer_search_clear",
+                    "when": "fileExplorer"
+                },
+
+                {
+                    "key": "up",
+                    "modifiers": [],
+                    "action": "menu_up",
+                    "when": "menu"
+                },
+                {
+                    "key": "up",
+                    "modifiers": [],
+                    "action": "popup_select_prev",
+                    "when": "popup"
+                },
+                {
+                    "key": "up",
+                    "modifiers": [],
+                    "action": "prompt_select_prev",
+                    "when": "prompt"
+                },
+                {
+                    "key": "up",
+                    "modifiers": [
+                        "shift"
+                    ],
+                    "action": "file_explorer_extend_selection_up",
+                    "when": "fileExplorer"
+                },
+                {
+                    "key": "up",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "tree_up_5",
+                    "when": "fileExplorer"
+                },
+                {
+                    "key": "up",
+                    "modifiers": [],
+                    "action": "file_explorer_up",
+                    "when": "fileExplorer"
+                },
+
+                {
+                    "key": "down",
+                    "modifiers": [],
+                    "action": "menu_down",
+                    "when": "menu"
+                },
+                {
+                    "key": "down",
+                    "modifiers": [],
+                    "action": "popup_select_next",
+                    "when": "popup"
+                },
+                {
+                    "key": "down",
+                    "modifiers": [],
+                    "action": "prompt_select_next",
+                    "when": "prompt"
+                },
+                {
+                    "key": "down",
+                    "modifiers": [
+                        "shift"
+                    ],
+                    "action": "file_explorer_extend_selection_down",
+                    "when": "fileExplorer"
+                },
+                {
+                    "key": "down",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "tree_down_5",
+                    "when": "fileExplorer"
+                },
+                {
+                    "key": "down",
+                    "modifiers": [],
+                    "action": "file_explorer_down",
+                    "when": "fileExplorer"
+                },
+
+                {
+                    "key": "left",
+                    "modifiers": [],
+                    "action": "menu_left",
+                    "when": "menu"
+                },
+                {
+                    "key": "left",
+                    "modifiers": [],
+                    "action": "prompt_move_left",
+                    "when": "prompt"
+                },
+                {
+                    "key": "left",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "prompt_move_word_left",
+                    "when": "prompt"
+                },
+                {
+                    "key": "left",
+                    "modifiers": [
+                        "shift"
+                    ],
+                    "action": "prompt_move_left_selecting",
+                    "when": "prompt"
+                },
+                {
+                    "key": "left",
+                    "modifiers": [
+                        "ctrl",
+                        "shift"
+                    ],
+                    "action": "prompt_select_word_left",
+                    "when": "prompt"
+                },
+                {
+                    "key": "left",
+                    "modifiers": [],
+                    "action": "file_explorer_collapse",
+                    "when": "fileExplorer"
+                },
+
+                {
+                    "key": "right",
+                    "modifiers": [],
+                    "action": "menu_right",
+                    "when": "menu"
+                },
+                {
+                    "key": "right",
+                    "modifiers": [],
+                    "action": "prompt_move_right",
+                    "when": "prompt"
+                },
+                {
+                    "key": "right",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "prompt_move_word_right",
+                    "when": "prompt"
+                },
+                {
+                    "key": "right",
+                    "modifiers": [
+                        "shift"
+                    ],
+                    "action": "prompt_move_right_selecting",
+                    "when": "prompt"
+                },
+                {
+                    "key": "right",
+                    "modifiers": [
+                        "ctrl",
+                        "shift"
+                    ],
+                    "action": "prompt_select_word_right",
+                    "when": "prompt"
+                },
+                {
+                    "key": "right",
+                    "modifiers": [],
+                    "action": "file_explorer_expand",
+                    "when": "fileExplorer"
+                },
+
+                {
+                    "key": "a",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "prompt_select_all",
+                    "when": "prompt"
+                },
+
+                {
+                    "key": "c",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "prompt_copy",
+                    "when": "prompt"
+                },
+                {
+                    "key": "c",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "file_explorer_copy",
+                    "when": "fileExplorer"
+                },
+
+                {
+                    "key": "e",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "toggle_file_explorer",
+                    "when": "normal"
+                },
+                {
+                    "key": "e",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "toggle_file_explorer",
+                    "when": "fileExplorer"
+                },
+
+                {
+                    "key": "f",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "open_live_grep",
+                    "when": "normal"
+                },
+                {
+                    "key": "f",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "file_explorer_new_directory",
+                    "when": "fileExplorer"
+                },
+
+                {
+                    "key": "g",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "goto_line",
+                    "when": "fileExplorer"
+                },
+
+                {
+                    "key": "n",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "file_explorer_new_file",
+                    "when": "fileExplorer"
+                },
+
+                {
+                    "key": "p",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "toggle_diagnostics_panel",
+                    "when": "normal"
+                },
+
+                {
+                    "key": "q",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "quick_open_files",
+                    "when": "normal"
+                },
+                {
+                    "key": "q",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "quick_open_files",
+                    "when": "fileExplorer"
+                },
+                {
+                    "key": "q",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "quick_open_files",
+                    "when": "global"
+                },
+
+                {
+                    "key": "r",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "file_explorer_rename",
+                    "when": "fileExplorer"
+                },
+
+                {
+                    "key": "s",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "save",
+                    "when": "normal"
+                },
+                {
+                    "key": "s",
+                    "modifiers": [
+                        "ctrl",
+                        "shift"
+                    ],
+                    "action": "save_all",
+                    "when": "normal"
+                },
+
+                {
+                    "key": "v",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "prompt_paste",
+                    "when": "prompt"
+                },
+                {
+                    "key": "v",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "file_explorer_paste",
+                    "when": "fileExplorer"
+                },
+
+                {
+                    "key": "x",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "prompt_cut",
+                    "when": "prompt"
+                },
+                {
+                    "key": "x",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "file_explorer_cut",
+                    "when": "fileExplorer"
+                },
+
+                {
+                    "key": "home",
+                    "modifiers": [],
+                    "action": "prompt_move_start",
+                    "when": "prompt"
+                },
+                {
+                    "key": "home",
+                    "modifiers": [
+                        "shift"
+                    ],
+                    "action": "prompt_move_home_selecting",
+                    "when": "prompt"
+                },
+
+                {
+                    "key": "end",
+                    "modifiers": [],
+                    "action": "prompt_move_end",
+                    "when": "prompt"
+                },
+                {
+                    "key": "end",
+                    "modifiers": [
+                        "shift"
+                    ],
+                    "action": "prompt_move_end_selecting",
+                    "when": "prompt"
+                },
+
+                {
+                    "key": "pageup",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "navigate_forward",
+                    "when": "normal"
+                },
+
+                {
+                    "key": "pagedown",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "navigate_back",
+                    "when": "normal"
+                },
+
+                {
+                    "key": "enter",
+                    "modifiers": [],
+                    "action": "menu_execute",
+                    "when": "menu"
+                },
+                {
+                    "key": "enter",
+                    "modifiers": [],
+                    "action": "popup_confirm",
+                    "when": "popup"
+                },
+                {
+                    "key": "enter",
+                    "modifiers": [],
+                    "action": "prompt_confirm",
+                    "when": "prompt"
+                },
+                {
+                    "key": "enter",
+                    "modifiers": [],
+                    "action": "settings_activate",
+                    "when": "settings"
+                },
+                {
+                    "key": "enter",
+                    "modifiers": [],
+                    "action": "file_explorer_open",
+                    "when": "fileExplorer"
+                },
+
+                {
+                    "key": "tab",
+                    "modifiers": [],
+                    "action": "prompt_accept_suggestion",
+                    "when": "prompt"
+                },
+                {
+                    "key": "tab",
+                    "modifiers": [],
+                    "action": "completion_accept",
+                    "when": "completion"
+                },
+                {
+                    "key": "tab",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "quick_open_buffers",
+                    "when": "normal"
+                },
+
+                {
+                    "key": "backspace",
+                    "modifiers": [],
+                    "action": "prompt_backspace",
+                    "when": "prompt"
+                },
+
+                {
+                    "key": "delete",
+                    "modifiers": [
+                        "shift"
+                    ],
+                    "action": "file_explorer_delete",
+                    "when": "fileExplorer"
+                },
+                {
+                    "key": "delete",
+                    "modifiers": [],
+                    "action": "file_explorer_delete",
+                    "when": "fileExplorer"
+                },
+
+                // code
+                {
+                    "key": "escape",
+                    "modifiers": [],
+                    "action": "close_tab_or_collapse_cursors",
+                    "when": "normal"
+                },
+
+                {
+                    "key": "up",
+                    "modifiers": [],
+                    "action": "move_up",
+                    "when": "normal"
+                },
+                {
+                    "key": "up",
+                    "modifiers": [
+                        "alt"
+                    ],
+                    "action": "move_line_up",
+                    "when": "normal"
+                },
+                {
+                    "key": "up",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "up_10_lines",
+                    "when": "normal"
+                },
+                {
+                    "key": "up",
+                    "modifiers": [
+                        "shift"
+                    ],
+                    "action": "select_up",
+                    "when": "normal"
+                },
+                {
+                    "key": "up",
+                    "modifiers": [
+                        "ctrl",
+                        "shift"
+                    ],
+                    "action": "select_up_10_lines",
+                    "when": "normal"
+                },
+
+                {
+                    "key": "down",
+                    "modifiers": [],
+                    "action": "move_down",
+                    "when": "normal"
+                },
+                {
+                    "key": "down",
+                    "modifiers": [
+                        "alt"
+                    ],
+                    "action": "move_line_down",
+                    "when": "normal"
+                },
+                {
+                    "key": "down",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "down_10_lines",
+                    "when": "normal"
+                },
+                {
+                    "key": "down",
+                    "modifiers": [
+                        "shift"
+                    ],
+                    "action": "select_down",
+                    "when": "normal"
+                },
+                {
+                    "key": "down",
+                    "modifiers": [
+                        "ctrl",
+                        "shift"
+                    ],
+                    "action": "select_down_10_lines",
+                    "when": "normal"
+                },
+
+                {
+                    "key": "left",
+                    "modifiers": [],
+                    "action": "move_left",
+                    "when": "normal"
+                },
+                {
+                    "key": "left",
+                    "modifiers": [
+                        "alt"
+                    ],
+                    "action": "dedent_selection",
+                    "when": "normal"
+                },
+                {
+                    "key": "left",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "move_word_left",
+                    "when": "normal"
+                },
+                {
+                    "key": "left",
+                    "modifiers": [
+                        "shift"
+                    ],
+                    "action": "select_left",
+                    "when": "normal"
+                },
+                {
+                    "key": "left",
+                    "modifiers": [
+                        "ctrl",
+                        "shift"
+                    ],
+                    "action": "select_word_left",
+                    "when": "normal"
+                },
+
+                {
+                    "key": "right",
+                    "modifiers": [],
+                    "action": "move_right",
+                    "when": "normal"
+                },
+                {
+                    "key": "right",
+                    "modifiers": [
+                        "alt"
+                    ],
+                    "action": "indent_lines",
+                    "when": "normal"
+                },
+                {
+                    "key": "right",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "move_word_end",
+                    "when": "normal"
+                },
+                {
+                    "key": "right",
+                    "modifiers": [
+                        "shift"
+                    ],
+                    "action": "select_right",
+                    "when": "normal"
+                },
+                {
+                    "key": "right",
+                    "modifiers": [
+                        "ctrl",
+                        "shift"
+                    ],
+                    "action": "select_word_end",
+                    "when": "normal"
+                },
+
+                {
+                    "key": "a",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "select_all",
+                    "when": "normal"
+                },
+
+                {
+                    "key": "c",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "copy",
+                    "when": "normal"
+                },
+
+                {
+                    "key": "g",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "goto_line",
+                    "when": "normal"
+                },
+
+                {
+                    "key": "j",
+                    "modifiers": [
+                        "alt"
+                    ],
+                    "action": "lsp_implementation",
+                    "when": "normal"
+                },
+                {
+                    "key": "j",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "lsp_goto_definition",
+                    "when": "normal"
+                },
+
+                {
+                    "key": "r",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "lsp_rename",
+                    "when": "normal"
+                },
+
+                {
+                    "key": "v",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "paste",
+                    "when": "normal"
+                },
+
+                {
+                    "key": "w",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "add_cursor_next_match",
+                    "when": "normal"
+                },
+                {
+                    "key": "w",
+                    "modifiers": [
+                        "ctrl",
+                        "shift"
+                    ],
+                    "action": "select_all_matches",
+                    "when": "normal"
+                },
+
+                {
+                    "key": "x",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "cut",
+                    "when": "normal"
+                },
+
+                {
+                    "key": "z",
+                    "modifiers": [
+                        "alt"
+                    ],
+                    "action": "redo",
+                    "when": "normal"
+                },
+                {
+                    "key": "z",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "undo",
+                    "when": "normal"
+                },
+
+                {
+                    "key": " ",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "lsp_completion",
+                    "when": "normal"
+                },
+                {
+                    "key": " ",
+                    "modifiers": [
+                        "ctrl",
+                        "shift"
+                    ],
+                    "action": "lsp_signature_help",
+                    "when": "normal"
+                },
+
+                {
+                    "key": "/",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "toggle_comment",
+                    "when": "normal"
+                },
+
+                {
+                    "key": "home",
+                    "modifiers": [],
+                    "action": "smart_home",
+                    "when": "normal"
+                },
+                {
+                    "key": "home",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "move_document_start",
+                    "when": "normal"
+                },
+                {
+                    "key": "home",
+                    "modifiers": [
+                        "shift"
+                    ],
+                    "action": "select_smart_home",
+                    "when": "normal"
+                },
+                {
+                    "key": "home",
+                    "modifiers": [
+                        "ctrl",
+                        "shift"
+                    ],
+                    "action": "select_document_start",
+                    "when": "normal"
+                },
+
+                {
+                    "key": "end",
+                    "modifiers": [],
+                    "action": "move_line_end",
+                    "when": "normal"
+                },
+                {
+                    "key": "end",
+                    "modifiers": [
+                        "ctrl"
+                    ],
+                    "action": "move_document_end",
+                    "when": "normal"
+                },
+                {
+                    "key": "end",
+                    "modifiers": [
+                        "shift"
+                    ],
+                    "action": "select_line_end",
+                    "when": "normal"
+                },
+                {
+                    "key": "end",
+                    "modifiers": [
+                        "ctrl",
+                        "shift"
+                    ],
+                    "action": "select_document_end",
+                    "when": "normal"
+                },
+
+                {
+                    "key": "pageup",
+                    "modifiers": [],
+                    "action": "add_cursor_above",
+                    "when": "normal"
+                },
+
+                {
+                    "key": "pagedown",
+                    "modifiers": [],
+                    "action": "add_cursor_below",
+                    "when": "normal"
+                },
+
+                {
+                    "key": "enter",
+                    "modifiers": [],
+                    "action": "insert_newline",
+                    "when": "normal"
+                },
+                {
+                    "key": "enter",
+                    "modifiers": [
+                        "shift"
+                    ],
+                    "action": "insert_newline",
+                    "when": "normal"
+                },
+
+                {
+                    "key": "tab",
+                    "modifiers": [],
+                    "action": "insert_tab",
+                    "when": "normal"
+                },
+
+                {
+                    "key": "backspace",
+                    "modifiers": [],
+                    "action": "delete_backward",
+                    "when": "normal"
+                }
+            ]
+        }
+    },
+    "active_keybinding_map": "custom"
+}

@@ -1,90 +1,83 @@
 {
     "$help": "https://aka.ms/terminal-documentation",
     "$schema": "https://aka.ms/terminal-profiles-schema",
-    "actions":
-    [
-        {
-            "command":
-            {
-                "action": "splitPane",
-                "split": "down"
-            },
-            "id": "User.splitPane.down"
-        },
+    "actions": [
         {
             "command": "closePane",
             "id": "User.closePane"
         },
         {
-            "command":
-            {
+            "command": {
+                "action": "splitPane",
+                "split": "down",
+                "splitMode": "duplicate"
+            },
+            "id": "User.splitPane.down"
+        },
+        {
+            "command": {
                 "action": "moveFocus",
                 "direction": "nextInOrder"
             },
             "id": "User.focusNextPane"
         },
         {
-            "command":
-            {
+            "command": {
                 "action": "splitPane",
-                "split": "up"
+                "split": "up",
+                "splitMode": "duplicate"
             },
             "id": "User.splitPane.up"
         },
         {
-            "command":
-            {
+            "command": {
                 "action": "splitPane",
-                "split": "left"
+                "split": "left",
+                "splitMode": "duplicate"
             },
             "id": "User.splitPane.left"
         },
         {
-            "command":
-            {
+            "command": {
                 "action": "splitPane",
-                "split": "right"
+                "split": "right",
+                "splitMode": "duplicate"
             },
             "id": "User.splitPane.right"
-        },
-        {
-            "command":
-            {
-                "action": "sendInput",
-                "input": "\u001f"
-            },
-            "id": "User.sendInput.64715183"
         }
     ],
     "alwaysShowTabs": false,
     "copyOnSelect": true,
     "defaultProfile": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
     "disableAnimations": true,
-    "keybindings":
-    [
+    "keybindings": [
+        {
+            "id": "User.closePane",
+            "keys": "esc"
+        },
         {
             "id": "User.focusNextPane",
             "keys": "ctrl+t"
         },
         {
             "id": null,
-            "keys": "ctrl+shift+1"
+            "keys": "ctrl+alt+2"
         },
         {
-            "id": "User.sendInput.64715183",
-            "keys": "ctrl+/"
+            "id": null,
+            "keys": "ctrl+alt+9"
+        },
+        {
+            "id": null,
+            "keys": "win+sc(41)"
         },
         {
             "id": "User.splitPane.down",
             "keys": "ctrl+alt+down"
         },
         {
-            "id": "User.closePane",
-            "keys": "ctrl+k"
-        },
-        {
-            "id": null,
-            "keys": "win+sc(41)"
+            "id": "User.splitPane.right",
+            "keys": "ctrl+alt+right"
         },
         {
             "id": null,
@@ -95,16 +88,24 @@
             "keys": "ctrl+alt+up"
         },
         {
-            "id": "User.splitPane.right",
-            "keys": "ctrl+alt+right"
+            "id": "User.splitPane.left",
+            "keys": "ctrl+alt+left"
+        },
+        {
+            "id": null,
+            "keys": "alt+shift+down"
+        },
+        {
+            "id": null,
+            "keys": "ctrl+tab"
+        },
+        {
+            "id": null,
+            "keys": "ctrl+shift+1"
         },
         {
             "id": null,
             "keys": "alt+enter"
-        },
-        {
-            "id": "User.splitPane.left",
-            "keys": "ctrl+alt+left"
         },
         {
             "id": null,
@@ -165,14 +166,6 @@
         {
             "id": null,
             "keys": "alt+shift+up"
-        },
-        {
-            "id": null,
-            "keys": "ctrl+tab"
-        },
-        {
-            "id": null,
-            "keys": "alt+shift+down"
         },
         {
             "id": null,
@@ -288,14 +281,6 @@
         },
         {
             "id": null,
-            "keys": "ctrl+alt+2"
-        },
-        {
-            "id": null,
-            "keys": "ctrl+alt+9"
-        },
-        {
-            "id": null,
             "keys": "ctrl+alt+3"
         },
         {
@@ -365,23 +350,23 @@
         {
             "id": null,
             "keys": "menu"
+        },
+        {
+            "id": null,
+            "keys": "alt+shift+left"
         }
     ],
-    "newTabMenu":
-    [
+    "newTabMenu": [
         {
             "type": "remainingProfiles"
         }
     ],
-    "profiles":
-    {
-        "defaults":
-        {
+    "profiles": {
+        "defaults": {
             "adjustIndistinguishableColors": "always",
-            "colorScheme": "Ottosson",
+            "colorScheme": "Vintage",
             "cursorShape": "filledBox",
-            "font":
-            {
+            "font": {
                 "cellHeight": "1.25",
                 "cellWidth": "0.5",
                 "face": "JetBrainsMono Nerd Font Mono",
@@ -389,13 +374,12 @@
                 "weight": "bold"
             },
             "intenseTextStyle": "none",
-            "opacity": 75,
+            "opacity": 25,
             "padding": "5,5,0,0",
             "scrollbarState": "hidden",
             "useAcrylic": true
         },
-        "list":
-        [
+        "list": [
             {
                 "commandline": "%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
                 "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",

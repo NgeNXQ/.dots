@@ -32,13 +32,6 @@
         },
     },
     {
-        "context": "FileFinder || (FileFinder > Picker > Editor)",
-        "bindings": {
-            "shift-.": "command_palette::Toggle",
-        },
-    },
-
-    {
         "context": "Editor",
         "use_key_equivalents": true,
         "bindings": {
@@ -180,7 +173,7 @@
         "use_key_equivalents": true,
         "bindings": {
             "ctrl-q": "file_finder::Toggle",
-            "ctrl-tab": "tab_switcher::Toggle",
+            "ctrl-tab": "tab_switcher::ToggleAll",
 
             "ctrl-s": "workspace::Save",
             "ctrl-shift-s": "workspace::SaveAll",
@@ -194,7 +187,8 @@
 
             "ctrl-e": "project_panel::Toggle",
             "ctrl-d": "debug_panel::Toggle",
-            "ctrl-p": "diagnostics::Deploy",
+            "ctrl-p": "command_palette::Toggle",
+            "ctrl-shift-p": "diagnostics::Deploy",
             "ctrl-f": "pane::DeploySearch",
             "ctrl-t": "workspace::NewCenterTerminal",
 

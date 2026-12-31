@@ -8,7 +8,7 @@
     "buffer_font_family": "JetBrains Mono",
     "buffer_font_weight": 600,
     "buffer_line_height": {
-        "custom": 1.3,
+        "custom": 1.25,
     },
     "buffer_font_features": {
         "calt": true,
@@ -60,6 +60,7 @@
     },
     "global_lsp_settings": {
         "button": false,
+        "semantic_token_rules": [{ "token_type": "field", "style": ["variable"] }],
     },
     "show_call_status_icon": false,
     "git_panel": {
@@ -162,7 +163,7 @@
     },
     "base_keymap": "None",
     "experimental.theme_overrides": {
-        "background": "#0a0c10b3",
+        "background": "#00000080",
         "background.appearance": "blurred",
 
         "tab.active_background": "#00000000",
@@ -182,7 +183,7 @@
         "title_bar.background": "#00000000",
         "title_bar.inactive_background": "#00000000",
         "status_bar.background": "#00000000",
-        "elevated_surface.background": "#12141a",
+        "elevated_surface.background": "#0a0a0a",
 
         "hint.background": "#1c2a3d",
         "info.background": "#1c2a3d",
@@ -195,9 +196,6 @@
             },
             "function": {
                 "color": "#8EC07C",
-            },
-            "function.macro": {
-                "color": "#928374",
             },
             "property": {
                 "color": "#8EC07C",
@@ -253,16 +251,10 @@
             "variable.parameter": {
                 "color": "#EBDBB2",
             },
-            "operator": {
+            "hint": {
                 "color": "#928374",
             },
-            "punctuation": {
-                "color": "#928374",
-            },
-            "punctuation.bracket": {
-                "color": "#928374",
-            },
-            "punctuation.delimiter": {
+            "preproc": {
                 "color": "#928374",
             },
             "comment": {
@@ -273,14 +265,23 @@
                 "color": "#928374",
                 "font_style": "italic",
             },
-            "hint": {
+            "operator": {
+                "color": "#928374",
+            },
+            "function.macro": {
                 "color": "#928374",
             },
             "predictive": {
                 "color": "#928374",
                 "font_style": "italic",
             },
-            "preproc": {
+            "punctuation": {
+                "color": "#928374",
+            },
+            "punctuation.bracket": {
+                "color": "#928374",
+            },
+            "punctuation.delimiter": {
                 "color": "#928374",
             },
             "string.regex": {
